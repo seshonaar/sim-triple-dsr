@@ -1,0 +1,7 @@
+# Local backups, logs and registry exports (never commit machine-specific data)
+*.bak-*
+*.reg
+*.log
+backups/
+.DS_Store
+Thumbs.db
